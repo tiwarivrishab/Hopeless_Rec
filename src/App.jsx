@@ -116,7 +116,7 @@ function App() {
 
     setUsername(trimmedName);
 
-    alert("Profile saved!");
+    alert("Good JOB! Move on to the Main Page!!");
   };
 
   // =========================
